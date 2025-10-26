@@ -1,0 +1,15 @@
+node_modules
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+build/
+.pnp.*
+
+# IDE / OS specific
+.vscode/
+.DS_Store

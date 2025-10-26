@@ -1,0 +1,12 @@
+langchain
+langgraph
+langchain-community
+langchain-text-splitters
+faiss-cpu
+fastapi
+uvicorn
+pydantic
+# For local embeddings
+sentence-transformers
+# For local LLM via Ollama
+langchain-ollama

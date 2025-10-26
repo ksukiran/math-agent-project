@@ -1,0 +1,7 @@
+
+Question: Natalia sold 48 liters of milk in the morning and 27 liters in the afternoon. If a liter of milk costs $1.50, how much money did she earn in total?
+Solution: Step 1: Calculate the total liters of milk sold. 48 + 27 = 75 liters. Step 2: Calculate the total earnings. 75 * $1.50 = $112.50. Final Answer: Natalia earned $112.50.
+Question: A rectangle has a length of 15 cm and a width of 8 cm. What is its perimeter and area?
+Solution: Step 1: Calculate the perimeter. P = 2 * (15 + 8) = 46 cm. Step 2: Calculate the area. A = 15 * 8 = 120 sq cm. Final Answer: The perimeter is 46 cm and the area is 120 sq cm.
+Question: If a train travels at 120 km/h, how far will it travel in 3.5 hours?
+Solution: Step 1: Use the formula distance = speed * time. Step 2: Distance = 120 * 3.5 = 420 km. Final Answer: The train will travel 420 km.
